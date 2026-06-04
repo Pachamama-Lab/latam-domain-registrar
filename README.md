@@ -1,0 +1,1 @@
+/home/furstlight/Documents/Furstlight_MasterVault/01_Projects/LATAM_Domain_Registrar/00_INDEX.md
